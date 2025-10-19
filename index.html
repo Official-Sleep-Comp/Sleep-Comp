@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sleep Competition Registration</title>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #0f1724 0%, #0c1322 100%);
+      color: #f2f2f2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      background: #0050d7;
+      color: white;
+      padding: 40px 20px;
+      width: 100%;
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+    header p.slogan {
+      font-size: 18px;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    main {
+      max-width: 600px;
+      width: 90%;
+      background: #151c2e;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+      margin-top: -40px;
+      z-index: 2;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 0;
+      font-size: 28px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    label {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    input, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 14px;
+    }
+    input[type="submit"] {
+      background: linear-gradient(90deg, #9ee6b1, #6bd3ff);
+      color: #052026;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    input[type="submit"]:hover {
+      transform: scale(1.03);
+    }
+
+    section.rules {
+      margin-top: 30px;
+    }
+    section.rules h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    ol li {
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 13px;
+      color: #a0a8b8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SLEEP COMPETITION</h1>
+    <p class="slogan">Drift, Dream, Dominate</p>
+  </header>
+
+  <main>
+    <h2>Register Now</h2>
+    <p style="text-align:center;color:#cfd3e0;font-size:15px">Bed time is <strong>12PM 23rd October 2026</strong><br>Sleep for as long as you can!</p>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="note">Additional Info (optional)</label>
+      <textarea id="note" name="note" placeholder="Any special notes..."></textarea>
+
+      <input type="submit" value="Register">
+    </form>
+
+    <section class="rules">
+      <h3>Scoring Rules</h3>
+      <ol>
+        <li>The more you sleep</li>
+        <li>The louder the snoring</li>
+        <li>The more deeply you sleep</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Sleep Competition — All rights reserved
+  </footer>
+</body>
+</html>
